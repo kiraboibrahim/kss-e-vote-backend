@@ -1,0 +1,10 @@
+[run]
+branch = True
+omit = *migrations*,
+       *urls*,
+       *test*,
+       *admin*,
+       ./manage.py,
+       ./e-vote-backend/config/*,
+       ./e-vote-backend/wsgi.py,
+       *__init__*
